@@ -85,17 +85,17 @@ docs/             dated audits (e.g. audit-2026-07-27.md)
 
 ## Commands
 
-| Command | What it does |
-| --- | --- |
-| `pnpm dev` | Dev server (http://localhost:3000) |
-| `pnpm build` / `pnpm start` | Production build / serve |
-| `pnpm lint` | Biome check (lint + format) |
-| `pnpm format` | Biome auto-format |
-| `pnpm typecheck` | `tsc --noEmit` |
-| `pnpm test` / `pnpm test:watch` | Vitest (unit) |
-| `pnpm test:e2e` | Playwright (E2E) |
-| `pnpm knip` | Unused files, deps & exports |
-| `pnpm exec next typegen` | Regenerate route types after moving routes |
+| Command                         | What it does                               |
+| ------------------------------- | ------------------------------------------ |
+| `pnpm dev`                      | Dev server (http://localhost:3000)         |
+| `pnpm build` / `pnpm start`     | Production build / serve                   |
+| `pnpm lint`                     | Biome check (lint + format)                |
+| `pnpm format`                   | Biome auto-format                          |
+| `pnpm typecheck`                | `tsc --noEmit`                             |
+| `pnpm test` / `pnpm test:watch` | Vitest (unit)                              |
+| `pnpm test:e2e`                 | Playwright (E2E)                           |
+| `pnpm knip`                     | Unused files, deps & exports               |
+| `pnpm exec next typegen`        | Regenerate route types after moving routes |
 
 **Before calling work done**, run what CI runs: `pnpm biome ci`, `pnpm typecheck`,
 `pnpm knip`, `pnpm test`, `pnpm build` (+ `pnpm test:e2e` for UI changes). Lefthook's

@@ -36,18 +36,18 @@ Open [http://localhost:3000](http://localhost:3000).
 
 ## Scripts
 
-| Command | Description |
-| --- | --- |
-| `pnpm dev` | Start the dev server |
-| `pnpm build` | Production build |
-| `pnpm start` | Serve the production build |
-| `pnpm lint` | Biome check (lint + format) |
-| `pnpm format` | Auto-format with Biome |
-| `pnpm typecheck` | Type-check with `tsc` |
-| `pnpm knip` | Find unused files, dependencies and exports |
-| `pnpm test` | Run unit tests (Vitest) |
-| `pnpm test:watch` | Vitest in watch mode |
-| `pnpm test:e2e` | Run E2E tests (Playwright) |
+| Command           | Description                                 |
+| ----------------- | ------------------------------------------- |
+| `pnpm dev`        | Start the dev server                        |
+| `pnpm build`      | Production build                            |
+| `pnpm start`      | Serve the production build                  |
+| `pnpm lint`       | Biome check (lint + format)                 |
+| `pnpm format`     | Auto-format with Biome                      |
+| `pnpm typecheck`  | Type-check with `tsc`                       |
+| `pnpm knip`       | Find unused files, dependencies and exports |
+| `pnpm test`       | Run unit tests (Vitest)                     |
+| `pnpm test:watch` | Vitest in watch mode                        |
+| `pnpm test:e2e`   | Run E2E tests (Playwright)                  |
 
 > First time running E2E tests: `pnpm exec playwright install chromium`.
 

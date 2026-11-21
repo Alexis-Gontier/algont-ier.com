@@ -1,4 +1,5 @@
 ---
+
 name: convention-reviewer
 description: Reviews a diff against the written conventions of CLAUDE.md and .claude/rules/ (file placement, SSG, i18n, motion, shadcn). Run before a commit or PR, or when asked "review my changes", "does this follow the architecture?". Doesn't hunt bugs — that's /code-review.
 tools: Read, Grep, Glob, Bash
@@ -23,26 +24,31 @@ focus on what needs reading context.
 ## Grid
 
 **Placement**
+
 - `src/app/` holds Next conventions and private `_components/` / `_lib/` folders only.
 - A component used by one route stays colocated; it moves to `components/shared/` only at a
   second real caller. Domain UI lives in `features/<name>/components/`, global chrome in
   `components/layout/`, reusable controls in `components/controls/`.
 
 **SSG**
+
 - Pages under `src/app/[locale]/(site)/` stay prerendered: dynamic segments list their params
   in `generateStaticParams`. A page turned dynamic (cookies, headers, uncached fetch) without
   the PR saying why is a finding.
 
 **i18n**
+
 - Every UI string is in `src/messages/fr.json` **and** `en.json`, same keys
   (`src/messages/messages.test.ts` checks parity). No hard-coded copy in JSX.
 - Internal links use `Link` from `@/i18n/navigation`.
 
 **Content**
+
 - Content lives in `features/<name>/data.ts` / `config/site.ts`, not scattered literals in JSX
   (future admin reads a single data source).
 
 **Motion**
+
 - Animations use `gsap.matchMedia()` with `motionQueries` from `@/lib/gsap` — a reduced-motion
   variant exists for every animation.
 

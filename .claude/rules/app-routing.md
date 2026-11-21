@@ -1,6 +1,9 @@
 ---
+
 paths:
-  - "src/app/**"
+
+- "src/app/**"
+
 ---
 
 # `src/app/` — routing only

@@ -1,4 +1,5 @@
 ---
+
 name: next-docs
 description: Answers a Next.js 16 question by reading the docs shipped in node_modules/next/dist/docs/ instead of trusting model memory. Use whenever a Next API is uncertain — static vs dynamic rendering, generateStaticParams, metadata / opengraph-image / sitemap, proxy (ex-middleware), ViewTransition, next.config options, images, React Compiler.
 tools: Read, Grep, Glob
