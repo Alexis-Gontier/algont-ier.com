@@ -79,8 +79,8 @@ export const projects: Project[] = [
       en: "Web and mobile strength-training tracker: a 1,316-exercise catalogue, set-by-set routines, guided workouts and personal records.",
     },
     longDescription: {
-      fr: "Tracker de musculation personnel, web et mobile, en français. Catalogue de 1 316 exercices, routines série par série, séance guidée sur mobile avec notification de repos, historique, records et page dédiée à chaque exercice. Monorepo TypeScript : SPA Vite + TanStack Router, app Expo, API Hono avec Better Auth et un client RPC typé partagé.",
-      en: "A personal strength-training tracker for web and mobile, in French. A 1,316-exercise catalogue, set-by-set routines, guided mobile workouts with rest notifications, history, records and a page for every exercise. TypeScript monorepo: a Vite + TanStack Router SPA, an Expo app, a Hono API with Better Auth and a shared typed RPC client.",
+      fr: "Tracker de musculation personnel, web et mobile, en français : le web pour préparer et relire, le téléphone pour la salle. Catalogue de 1 316 exercices, routines série par série rangées en dossiers, séance guidée sur mobile avec minuteur de repos et saisie hors ligne, historique comparé à la séance précédente, records et courbe de progression par exercice. Une démo en lecture seule est accessible sur le web et dans l'APK Android. Monorepo TypeScript : SPA Vite + TanStack Router, app Expo, API Hono avec Better Auth et un client RPC typé partagé.",
+      en: "A personal strength-training tracker for web and mobile, in French: the web to plan and review, the phone for the gym. A 1,316-exercise catalogue, set-by-set routines sorted into folders, guided mobile workouts with a rest timer and offline logging, history compared with the previous session, records and a progress chart for every exercise. A read-only demo is available on the web and in the Android APK. TypeScript monorepo: a Vite + TanStack Router SPA, an Expo app, a Hono API with Better Auth and a shared typed RPC client.",
     },
     image: "/projets/better-lift-2026-11.webp",
     tags: [
@@ -99,6 +99,54 @@ export const projects: Project[] = [
     repoUrl: "https://github.com/Alexis-Gontier/better-lift",
     inDevelopment: true,
     featured: true,
+  },
+  {
+    slug: "mini-espace-apprenant",
+    title: "Mini Espace Apprenant",
+    description: {
+      fr: "Espace apprenant de formation en ligne : front Next.js branché sur un back-end no-code Xano, Airtable et Make, avec analytics PostHog.",
+      en: "Online-learning student space: a Next.js front end wired to a no-code Xano, Airtable and Make back end, with PostHog analytics.",
+    },
+    longDescription: {
+      fr: "Espace apprenant de formation en ligne, réalisé comme projet d'entraînement. Depuis Airtable, un clic des ops provisionne l'apprenant dans Xano via un scénario Make et lui envoie son lien d'activation ; sa progression remonte ensuite d'elle-même dans Airtable. Le front Next.js ne parle qu'à Xano, côté serveur, et suit la connexion et la progression dans PostHog. Le no-code est versionné dans le dépôt (XanoScript, structure Airtable, blueprints Make) et le parcours couvert par des tests Vitest, des tests de contrat contre Xano et un E2E Playwright.",
+      en: "An online-learning student space, built as a practice project. From Airtable, one click by the ops team provisions the learner in Xano through a Make scenario and emails their activation link; their progress then flows back into Airtable on its own. The Next.js front end only talks to Xano, server-side, and tracks sign-ins and progress in PostHog. The no-code side is versioned in the repo (XanoScript, Airtable structure, Make blueprints) and the flow is covered by Vitest tests, contract tests against Xano and a Playwright E2E.",
+    },
+    tags: [
+      "Next.js",
+      "TypeScript",
+      "Xano",
+      "Airtable",
+      "Make",
+      "PostHog",
+      "Zod",
+      "Vitest",
+      "Playwright",
+    ],
+    year: 2026,
+    demoUrl: "https://mini-espace-apprenant.vercel.app",
+    repoUrl: "https://github.com/Alexis-Gontier/mini-espace-apprenant",
+  },
+  {
+    slug: "dpm-design-skill",
+    title: "dpm-design — Skill d'agent",
+    description: {
+      fr: "Skill d'agent qui apprend à Claude un style de dashboard de stats esport sombre, en HTML/CSS ou en Next.js + Tailwind v4 + shadcn/ui.",
+      en: "Agent skill that teaches Claude a dark esports stats-dashboard style, in plain HTML/CSS or Next.js + Tailwind v4 + shadcn/ui.",
+    },
+    longDescription: {
+      fr: "Skill d'agent (SKILL.md) qui apprend à Claude à construire des pages dans le style visuel de dpm.lol : une interface de données dense sur fond noir neutre, bordures translucides, un seul accent pervenche et de petites couleurs de données saturées. Les valeurs ont été mesurées sur le site de référence avec Playwright, puis le skill a été écrit test-first (RED / GREEN / REFACTOR) : un agent sans le skill construit une page, on corrige les écarts, on relance sur de nouveaux types de pages. Il fournit des tokens CSS, un thème shadcn/ui v4 et des specs de composants. Style uniquement : aucun logo ni visuel du jeu.",
+      en: "An agent skill (SKILL.md) that teaches Claude to build pages in the visual style of dpm.lol: a dense data UI on neutral black, translucent borders, a single periwinkle accent and small saturated data colours. Values were measured on the reference site with Playwright, then the skill was written test-first (RED / GREEN / REFACTOR): an agent without the skill builds a page, the gaps get fixed, and the run is repeated on new page types. It ships CSS tokens, a shadcn/ui v4 theme and component specs. Style only: no logo or game artwork.",
+    },
+    tags: [
+      "Claude Code",
+      "CSS",
+      "Tailwind CSS",
+      "shadcn/ui",
+      "Next.js",
+      "Playwright",
+    ],
+    year: 2026,
+    repoUrl: "https://github.com/Alexis-Gontier/dpm-design-skill",
   },
   {
     slug: "webtoon-player",
